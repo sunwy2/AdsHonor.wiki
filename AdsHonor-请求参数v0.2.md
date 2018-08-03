@@ -32,7 +32,7 @@
         "station" : "xxx" //基站信息
     }
 
-    "device_type": 2,
+    "device_type": "phone",
     "os_type":"android",
     "os_ver": "19",
     "screen_width": 100,
