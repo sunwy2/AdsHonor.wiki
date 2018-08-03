@@ -1,4 +1,4 @@
-Welcome to the AdsHonor wiki!
+ ```
 {
 "placements" :[{
     "placement_id" :xxx, // adshonor id
