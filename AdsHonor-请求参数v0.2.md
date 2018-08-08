@@ -1,4 +1,5 @@
  ```
+"s" : {
 {
 "placements" :[{
     "placement_id" :xxx, // adshonor id
@@ -16,7 +17,7 @@
 
  "app_info" : {
     "app_pkg":"com.lenovo.anyshare.gps",
-    "app_ver": "4040538"
+    "app_ver": 4040538
     "channel":"GOOGLEPLAY"
   }
 
@@ -34,7 +35,7 @@
 
     "device_type": "phone",
     "os_type":"android",
-    "os_ver": "19",
+    "os_ver": 19,
     "screen_width": 100,
     "screen_height": 300,
     "manufacturer": "OPPO",
@@ -48,7 +49,8 @@
     "idfa" : "" //IOS
     "android_id" :"xxx",
     "timezone" : "GMT+08:00",//时区  是否需要？
-    "lang" : en, // 设备语言
+    "lang" : "en", // 设备语言
     "country" : "CN", // 国家
   }
+}
 }
